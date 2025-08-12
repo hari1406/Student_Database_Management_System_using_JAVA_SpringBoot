@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Database Management System</title>
+    <style>
+        body {
+            background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-top: 40px;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            max-width: 400px;
+            margin: 40px auto;
+            background: rgba(255,255,255,0.9);
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+        li {
+            margin: 0;
+            border-bottom: 1px solid #eee;
+        }
+        li:last-child {
+            border-bottom: none;
+        }
+        a {
+            display: block;
+            padding: 18px 24px;
+            color: #f76b1c;
+            text-decoration: none;
+            font-size: 1.2em;
+            transition: background 0.2s, color 0.2s;
+            border-radius: 16px;
+        }
+        a:hover {
+            background: #f76b1c;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+<h1>Welcome to Student Database Management System</h1>
+<ul>
+    <li><a href="/students">View Students</a></li>
+    <li><a href="/students/add">Add Student</a></li>
+    <li><a href="/courses">View Courses</a></li>
+    <li><a href="/courses/add">Add Course</a></li>
+    <li><a href="/passports/add">Add Passport</a></li>
+    <li><a href="/reviews/add?id=1">Add Review</a></li>
+</ul>
+</body>
+</html>
